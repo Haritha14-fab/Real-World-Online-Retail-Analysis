@@ -1,0 +1,15 @@
+Task 5: Analytics Report & Insights Documentation
+
+This project, titled “Online Retail Business Performance Analysis,” demonstrates an end-to-end business analytics workflow using transactional retail data. The objective is to convert raw invoice-level records into meaningful performance measures that can support decisions related to sales growth, product planning, customer engagement, and geographic expansion.
+
+The analysis begins by defining key business questions: How does sales performance change over time? Which products contribute the most to sales? Which countries generate the highest transaction value? How many invoices and customers are represented in the eligible sales data? Are there data-quality issues that could affect reporting? These questions guide the selection of metrics and visualizations.
+
+The Python workflow uses Pandas and NumPy for data preparation and analysis, and Matplotlib for charts. It checks missing values and duplicate records, standardizes column names, converts transaction dates, and separates positive sales transactions from cancelled or invalid records. Revenue is calculated at line level as quantity multiplied by unit price. The project then produces monthly sales trends, top-performing products, country-level performance, invoice-based average order value, and customer-level purchase metrics where customer identifiers are available.
+
+The generated deliverables include KPI and data-quality CSV files, monthly and geographic summaries, product rankings, customer metrics, three visualizations, and a concise automated findings summary. The report is designed to make the analytical process reproducible: all numerical findings are calculated from the dataset at run time rather than manually inserted or assumed.
+
+Business recommendations should be based on the generated outputs. For example, consistently high-performing products can be considered for stock-priority review; countries with strong sales can be assessed for targeted campaigns; and monthly peaks can inform inventory and promotional planning. Customer-level metrics can help identify high-value segments for retention initiatives. These are decision-support suggestions, not claims of causation.
+
+The project documents its metric definitions and limitations. In particular, transaction-level sales are not equivalent to audited profit because costs, taxes, shipping, and other accounting adjustments may not be present. Missing customer identifiers also limit customer-level coverage. The results should therefore be interpreted as descriptive business insights and validated with operational context before implementation.
+
+Overall, this project demonstrates practical skills in Python, data cleaning, exploratory data analysis, KPI design, visualization, business interpretation, and professional analytics documentation.

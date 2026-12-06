@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/*.xlsx
+data/*.csv
+outputs/*
+!outputs/README.md

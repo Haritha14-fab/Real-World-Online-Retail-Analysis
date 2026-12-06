@@ -1,51 +1,22 @@
-# Task 5 — Analytics Report & Insights Documentation
-
-## Project
-**Online Retail Business Performance Analysis**
-
-This project turns transactional online-retail data into business KPIs, trend analysis, product and country performance summaries, customer-level metrics, and visual reports.
+# Real-World Dataset Analysis Project
 
 ## Dataset
-Use the UCI Online Retail dataset (Excel workbook commonly named `Online Retail.xlsx`). Download it from the UCI Machine Learning Repository and place the file at:
+Fisher's Iris dataset: 150 flower observations across three species (setosa, versicolor, virginica), with four measurements in centimetres. It is a classic real-world botanical measurement dataset, originally published by R. A. Fisher (1936) and distributed in the UCI Machine Learning Repository and scikit-learn.
 
-`data/Online Retail.xlsx`
+## Project tasks
+- Inspect structure, data types, missing values and duplicate rows.
+- Calculate descriptive statistics and species counts.
+- Explore correlations between numeric measurements.
+- Create bar, scatter and box plots.
+- Interpret findings and limitations.
 
-The dataset is not bundled in this ZIP. This keeps the project lightweight and avoids redistributing the source dataset.
-
-## Run on Windows (PowerShell)
-
+## Run
 ```powershell
-py -m venv .venv
-.\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-python analytics_report.py --input "data/Online Retail.xlsx" --output-dir outputs
+py -m pip install -r requirements.txt
+py analysis.py
 ```
+Open `Hands_On_Real_World_Analysis.ipynb` in Jupyter for the notebook version.
 
-If PowerShell blocks activation, run this once in the current terminal:
-
-```powershell
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-```
-
-Then activate the environment again.
-
-## Outputs
-The script creates:
-- `outputs/kpi_summary.csv` — headline metrics
-- `outputs/monthly_sales.csv` — monthly revenue and invoice counts
-- `outputs/top_products.csv` — highest-revenue products
-- `outputs/country_performance.csv` — country-level performance
-- `outputs/customer_metrics.csv` — customer-level purchasing metrics
-- `outputs/data_quality.csv` — missing values and duplicate-row checks
-- `outputs/monthly_sales.png`, `outputs/top_products.png`, `outputs/top_countries.png` — charts
-- `outputs/analysis_summary.txt` — automatically generated findings
-
-## Analytical definitions
-- **Line revenue** = Quantity × UnitPrice.
-- **Positive sales** use rows with Quantity > 0 and UnitPrice > 0.
-- **Net sales proxy** excludes cancelled invoices (invoice numbers beginning with `C`) and non-positive quantities/prices. It is still a transaction-level proxy, not audited accounting revenue.
-- **Average order value** = total positive sales proxy ÷ distinct eligible invoices.
-- **Customer metrics** are calculated only where CustomerID is available.
-
-## Important
-Do not copy sample numbers into your submission without running the script on the dataset. The outputs generated from your downloaded file are the evidence for the report. Interpret results as associations and descriptive patterns, not proof of causation.
+## Source
+UCI Machine Learning Repository — Iris Data Set:
+https://archive.ics.uci.edu/dataset/53/iris
